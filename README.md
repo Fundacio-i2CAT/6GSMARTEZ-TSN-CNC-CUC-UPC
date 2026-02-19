@@ -22,3 +22,6 @@ In another bash:
 ![Micro_TSN_Architecture drawio(1)](https://github.com/user-attachments/assets/1ace8aa7-6126-4eb5-b319-15924eb91ef0)
 
 
+### ACKs
+This work was  supported by the Spanish Ministry of Economic Affairs and Digital Transformation and the European Union – NextGenerationEU, in the framework of the Recovery Plan, Transformation and Resilience (PRTR) (Call UNICO I+D 5G 2021, ref. numbers
+ TSI-063000-2021-15 – 6GSMART-EZ). 
